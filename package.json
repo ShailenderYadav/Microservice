@@ -1,0 +1,24 @@
+{
+  "name": "microservice-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nest.js microservices with a dynamic Next.js form client.",
+  "scripts": {
+    "dev": "pnpm --filter @assignment/shared build && pnpm --parallel --filter product-service --filter order-service --filter client dev",
+    "dev:product": "pnpm --filter @assignment/shared build && pnpm --filter product-service dev",
+    "dev:order": "pnpm --filter @assignment/shared build && pnpm --filter order-service dev",
+    "dev:client": "pnpm --filter client dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md,css}\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.11",
+    "prettier": "^3.3.3",
+    "typescript": "^5.5.3"
+  },
+  "packageManager": "pnpm@9.5.0"
+}
